@@ -8,5 +8,6 @@ Blogs using org2blog
   + [[http://www.olivierberger.com/weblog/][WebLog Olivier Berger]]
   + [[http://www.rlazo.org/][rlazo's blog]]
   + [[http://www.hackinghistory.ca/][Hacking History]]
+  + [[http://www.sccg.sk/~chalmo/][Pri krbe]]
 
 Add any other blogs, that you know of. :)
