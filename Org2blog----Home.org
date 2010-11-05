@@ -1,0 +1,12 @@
+Blogs using org2blog
+  + [[http://sachachua.com/blog][sacha chua]]
+  + [[http://rvfubuntulinux.wordpress.com/][Rafael's Ubuntu Blog]]
+  + [[http://blog.pengworld.com/][Pengworld blog]]
+  + [[http://www.reflections.co.nz/wordpress/][Reflections Technology]]
+  + [[http://flaviosouza.org/blog/][actumlog]]
+  + [[http://mrblog.nl/][MrBlog]]
+  + [[http://www.olivierberger.com/weblog/][WebLog Olivier Berger]]
+  + [[http://www.rlazo.org/][rlazo's blog]]
+  + [[http://www.hackinghistory.ca/][Hacking History]]
+
+Add any other blogs, that you know of. :)
