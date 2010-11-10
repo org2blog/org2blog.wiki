@@ -9,6 +9,6 @@ Blogs using org2blog
   + [[http://www.rlazo.org/][rlazo's blog]]
   + [[http://www.hackinghistory.ca/][Hacking History]]
   + [[http://www.sccg.sk/~chalmo/][Pri krbe]]
-  + [[http://blog.ugnus.uk.eu.org/][Ramblings on Physics, Music & GNU/Linux]
+  + [[http://blog.ugnus.uk.eu.org/][Ramblings on Physics, Music & GNU/Linux]]
   
 Add any other blogs, that you know of. :)
