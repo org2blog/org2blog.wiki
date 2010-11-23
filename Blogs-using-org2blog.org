@@ -2,7 +2,7 @@ Blogs using org2blog
   + [[http://sachachua.com/blog][sacha chua]]
   + [[http://rvfubuntulinux.wordpress.com/][Rafael's Ubuntu Blog]]
   + [[http://blog.pengworld.com/][Pengworld blog]]
-  + [[http://www.reflections.co.nz/wordpress/][Reflections Technology]]
+  + [[http://www.reflections.co.nz/wordpress/][Reflection Technology]]
   + [[http://flaviosouza.org/blog/][actumlog]]
   + [[http://mrblog.nl/][MrBlog]]
   + [[http://www.olivierberger.com/weblog/][WebLog Olivier Berger]]
