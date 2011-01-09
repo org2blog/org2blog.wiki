@@ -1,6 +1,7 @@
 Blogs using org2blog
   + [[http://sachachua.com/blog][sacha chua]]
-  + [[http://rvfubuntulinux.wordpress.com/][Rafael's Ubuntu Blog]]
+  + [[http://rvfblog.wordpress.com/][Rafael's Blog]]
+  + [[http://graphtheoryinlatex.wordpress.com/][Graph Theory in LaTeX 2]]
   + [[http://blog.pengworld.com/][Pengworld blog]]
   + [[http://www.reflections.co.nz/wordpress/][Reflection Technology]]
   + [[http://flaviosouza.org/blog/][actumlog]]
