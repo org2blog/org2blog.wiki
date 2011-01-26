@@ -13,5 +13,5 @@ Blogs using org2blog
   + [[http://blog.ugnus.uk.eu.org/][Ramblings on Physics, Music & GNU/Linux]]
   + [[http://blog.nozav.org/][Humus numericus]]
   + [[http://crazythinking.wordpress.com/][Crazythinking]]
-  
+  + [[http://objectcommando.com][ObjectCommando]]
 Add any other blogs, that you know of. :)
