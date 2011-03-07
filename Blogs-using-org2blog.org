@@ -15,4 +15,5 @@ Blogs using org2blog
   + [[http://crazythinking.wordpress.com/][Crazythinking]]
   + [[http://objectcommando.com][ObjectCommando]]
   + [[http://alea.fr.eu.org/][Alea]]
+  + [[http://croniqueslinux.wordpress.com/][Cròniques d'un Nyu i un Pingüí (in catalan)]]
 Add any other blogs, that you know of. :)
