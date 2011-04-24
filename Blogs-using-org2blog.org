@@ -17,4 +17,5 @@ Blogs using org2blog
   + [[http://alea.fr.eu.org/][Alea]]
   + [[http://croniqueslinux.wordpress.com/][Cròniques d'un Nyu i un Pingüí (in catalan)]]
   + [[http://blog.mediaonfire.com/][Squiddo's Corner]]
+  + [[http://wdicc.com][wd and cc]]
 Add any other blogs, that you know of. :)
