@@ -18,4 +18,5 @@ Blogs using org2blog
   + [[http://croniqueslinux.wordpress.com/][Cròniques d'un Nyu i un Pingüí (in catalan)]]
   + [[http://blog.mediaonfire.com/][Squiddo's Corner]]
   + [[http://wdicc.com][wd and cc]]
+  + [[http://recolliments.wordpress.com/][Recolliments (Poetry in catalan)]]
 Add any other blogs, that you know of. :)
