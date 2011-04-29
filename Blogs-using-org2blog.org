@@ -19,4 +19,5 @@ Blogs using org2blog
   + [[http://blog.mediaonfire.com/][Squiddo's Corner]]
   + [[http://wdicc.com][wd and cc]]
   + [[http://recolliments.wordpress.com/][Recolliments (Poetry in catalan)]]
+  + [[http://emacsguru.wordpress.com/][Chen Bin's Blog]]
 Add any other blogs, that you know of. :)
