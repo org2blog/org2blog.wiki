@@ -20,4 +20,17 @@ Blogs using org2blog
   + [[http://wdicc.com][wd and cc]]
   + [[http://recolliments.wordpress.com/][Recolliments (Poetry in catalan)]]
   + [[http://emacsguru.wordpress.com/][Chen Bin's Blog]]
+  + [[http://irreal.org/blog/][Irreal]]
+  + [[http://dave.ofmassdestruction.com/][dave.ofmassdestruction.com]]
+  + [[http://modioyo.appspot.com/][modi's Micolog]]
+  + [[http://siddhant3s.heliohost.org/wp/][Yatantrika « Life, Universe and Everything]]
+  + [[http://stallmer.wordpress.com/][STALLMER]]
+  + [[http://blog.nethazard.net/][Gabriel Saldana's blog]]
+  + [[http://uiae.de/][uiae.de | another blog]]
+  + [[https://manandbytes.wordpress.com/][manandbytes]]
+  + [[http://42kettles.net/][42 kettles | Don't panic !]]
+  + [[http://eval.nu/][eval.nu]]
+  + [[http://ringloo.wordpress.com/][Blog]]
+  + [[http://tudocontra.wordpress.com/][Tudo Contra]]
+
 Add any other blogs, that you know of. :)
