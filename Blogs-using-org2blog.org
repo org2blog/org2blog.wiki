@@ -32,5 +32,6 @@ Blogs using org2blog
   + [[http://eval.nu/][eval.nu]]
   + [[http://ringloo.wordpress.com/][Blog]]
   + [[http://tudocontra.wordpress.com/][Tudo Contra]]
+  + [[http://blog.edencardim.com/][et cetera]]
 
 Add any other blogs, that you know of. :)
