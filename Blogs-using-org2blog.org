@@ -34,5 +34,6 @@ Blogs using org2blog
   + [[http://tudocontra.wordpress.com/][Tudo Contra]]
   + [[http://blog.edencardim.com/][et cetera]]
   + [[http://saira.mimamu.net/][saira.mimamu.net]]
+  + [[http://maroony.de/][maroony.de]]
 
 Add any other blogs, that you know of. :)
