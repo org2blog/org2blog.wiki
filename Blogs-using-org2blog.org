@@ -36,5 +36,6 @@ Blogs using org2blog
   + [[http://saira.mimamu.net/][saira.mimamu.net]]
   + [[http://maroony.de/][maroony.de]]
   + [[http://noorul.com/blog/][noorul islam :: my thoughts | gnu/linux, emacs and random thoughts]]
+  + [[http://lifeinlongfellow.com/][Life in Longfellow]]
 
 Add any other blogs, that you know of. :)
