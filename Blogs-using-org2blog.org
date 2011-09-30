@@ -38,5 +38,6 @@ Blogs using org2blog
   + [[http://noorul.com/blog/][noorul islam :: my thoughts | gnu/linux, emacs and random thoughts]]
   + [[http://lifeinlongfellow.com/][Life in Longfellow]]
   + [[http://avdi.org/devblog/][Virtuous Code]]
+  + [[http://catpainter.tk/][Roof Cat]]
 
 Add any other blogs, that you know of. :)
