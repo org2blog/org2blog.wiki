@@ -39,5 +39,6 @@ Blogs using org2blog
   + [[http://lifeinlongfellow.com/][Life in Longfellow]]
   + [[http://avdi.org/devblog/][Virtuous Code]]
   + [[http://catpainter.tk/][Roof Cat]]
+  + [[http://bytebaker.com/][The ByteBaker | Computer Science isn't a science and it's not about computers]]
 
 Add any other blogs, that you know of. :)
