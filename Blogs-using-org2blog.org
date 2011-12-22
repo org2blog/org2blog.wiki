@@ -19,7 +19,7 @@ Blogs using org2blog
   + [[http://blog.mediaonfire.com/][Squiddo's Corner]]
   + [[http://wdicc.com][wd and cc]]
   + [[http://recolliments.wordpress.com/][Recolliments (Poetry in catalan)]]
-  + [[http://emacsguru.wordpress.com/][Chen Bin's Blog]]
+  + [[http://blog.binchen.org/][Chen Bin's Blog]]
   + [[http://irreal.org/blog/][Irreal]]
   + [[http://dave.ofmassdestruction.com/][dave.ofmassdestruction.com]]
   + [[http://modioyo.appspot.com/][modi's Micolog]]
