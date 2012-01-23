@@ -42,6 +42,6 @@ Blogs using org2blog
   + [[http://bytebaker.com/][The ByteBaker | Computer Science isn't a science and it's not about computers]]
   + [[http://blog.zqlu.info/][时间&知识's碎片]]
   + [[http://lolole13.wordpress.com][Yet Another Noob's Blog]]
-  + [[http://langec.wordpress.com][Christoph Lange Weblog]] (featuring [[http://langec.wordpress.com/2012/01/20/blogging-from-emacs/][a post about org2blog]]
+  + [[http://langec.wordpress.com][Christoph Lange Weblog]] (featuring [[http://langec.wordpress.com/2012/01/20/blogging-from-emacs/][a post about org2blog]])
 
 Add any other blogs, that you know of. :)
