@@ -45,5 +45,6 @@ Blogs using org2blog
   + [[http://langec.wordpress.com][Christoph Lange Weblog]] (featuring [[http://langec.wordpress.com/2012/01/20/blogging-from-emacs/][a post about org2blog]])
   + [[http://synchronouslife.wordpress.com/][synchronouslife]]
   + [[http://www.xiaozhongren.com/][小众人]]
+  + [[http://www.alandmoore.com/blog][Thought Bucket]]
 
 Add any other blogs, that you know of. :)
