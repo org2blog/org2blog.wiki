@@ -44,5 +44,6 @@ Blogs using org2blog
   + [[http://lolole13.wordpress.com][Yet Another Noob's Blog]]
   + [[http://langec.wordpress.com][Christoph Lange Weblog]] (featuring [[http://langec.wordpress.com/2012/01/20/blogging-from-emacs/][a post about org2blog]])
   + [[http://synchronouslife.wordpress.com/][synchronouslife]]
+  + [[http://www.xiaozhongren.com/][小众人]]
 
 Add any other blogs, that you know of. :)
