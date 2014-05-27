@@ -49,5 +49,6 @@ Blogs using org2blog
   + [[http://adumont.fr/blog/][tony's blog]] (featuring [[http://adumont.fr/blog/blogging-with-org-mode-and-org2blog-to-publish-on-wordpress/][a post about org2blog too]])
   + [[http://www.mikeyboldt.com/][Mikey Boldt]]
   + [[http://wenshanren.org/][肉山博客(Wenshan's Blog)]]
+  + [[http://vxlabs.com/2014/05/25/emacs-24-with-prelude-org2blog-and-wordpress/][vxlabs]]
 
 Add any other blogs, that you know of. :)
