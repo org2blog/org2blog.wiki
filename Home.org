@@ -12,6 +12,9 @@ something about [[https://wordpress.com][WordPress]] and also [[https://www.gnu.
 mode]], too. Whether you know a little or lot, it is really easy to get started
 blogging with [[https://github.com/org2blog/org2blog][Org2Blog]].
 
+If you want to see some blogs run using Org2Blog check out a list of them
+[[https://github.com/org2blog/org2blog/wiki/Blogs-Using-Org2Blog][here]].
+
 ** Creating A Blog
 
 Before setting up Emacs you need to set up a WordPress instance.
@@ -43,7 +46,7 @@ professional references:
 - Server+Admin
   - [[https://www.digitalocean.com/][DigitalOcean]] + [[https://serverpilot.io/][ServerPilot]]
 - Server
-  - [[https://www.digitalocean.com/][DigitalOcean]] 
+  - [[https://www.digitalocean.com/][DigitalOcean]]
 
 ** Emacs, Org mode, and Org2Blog
 
