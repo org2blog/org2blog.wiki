@@ -15,6 +15,8 @@ blogging with [[https://github.com/org2blog/org2blog][Org2Blog]].
 If you want to see some blogs run using Org2Blog check out a list of them
 [[https://github.com/org2blog/org2blog/wiki/Blogs-Using-Org2Blog][here]].
 
+When you want to dig a little deeper check out some of the other pages too. 
+
 ** Creating A Blog
 
 Before setting up Emacs you need to set up a WordPress instance.
