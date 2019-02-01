@@ -1,4 +1,59 @@
+* Welcome
+
 For Bloggers—Org mode and WordPress are a match made in heaven.
 
 Here, our Org2Blog Wiki,  is a place to collect tips, tricks, ideas,
 best-practices, stories, and memories about this tool that we all love.
+
+* Quick Start
+
+If you made it this far then you probably want to start blogging, and know
+something about [[https://wordpress.com][WordPress]] and also [[https://www.gnu.org/software/emacs/][Emacs]]. Maybe you've played around with [[https://orgmode.org/][Org
+mode]], too. Whether you know a little or lot, it is really easy to get started
+blogging with [[https://github.com/org2blog/org2blog][Org2Blog]].
+
+** Creating A Blog
+
+Before setting up Emacs you need to set up a WordPress instance.
+
+The sheer volume of high quality resources out there on setting up your blog
+prevent me from listing any of them here. However what I do most want you to
+know are the style of hosting options available to you and how they impact
+your use of Org2Blog.
+
+There are basically four kinds of WordPress blog hosts each with pros and
+cons and the best fit for different kinds of people:
+
+| Type         | Cost     | Performance | Configurability | Support          | Expertise        | Scenario                                                                                                                                                                                                                   |
+|--------------+----------+-------------+-----------------+------------------+------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Shared       | Least    | Least       | Least           | Least            | Low              | Entry level blogging. Test water before moving higher. No work required.                                                                                                                                                   |
+| Dedicated    | High     | High        | Least           | High             | Low              | Pro and business blogging, or just want more. No work required.                                                                                                                                                            |
+| Server+Admin | Moderate | High        | High            | Moderate         | Moderate to High | Any level of blogging. Moderate to expert level sysadmin experience. Have options to auto-install and configure or do it all yourself. Includes sys-admins who configure, maintain, and support primary aspects of server. |
+| Server       | Least    | High        | High            | Moderate to High | High             | Same Server+Admin minus the Admin. You are 100% the admin.  Admin.                                                                                                                                                         |
+|              |          |             |                 |                  |                  |                                                                                                                                                                                                                            |
+
+
+With that in mind here are my recommendations based on personal experience and
+professional references:
+
+- Shared
+  - [[https://www.bluehost.com][Bluehost]] or [[https://www.siteground.com/][SiteGround]]
+- Dedicated
+  - [[https://wpengine.com][WP Engine]]
+- Server+Admin
+  - [[https://www.digitalocean.com/][DigitalOcean]] + [[https://serverpilot.io/][ServerPilot]]
+- Server
+  - [[https://www.digitalocean.com/][DigitalOcean]] 
+
+** Emacs, Org mode, and Org2Blog
+
+By now might know have a good idea of what you want to accomplish here.
+So take some time either to learn a little or a lot with only the goal of
+having fun and feeling satisfied. Just to enough to be able to login and post
+to your blog so you get warm-fuzzies about it. When you feel settled in, start
+configuring your blog with all of the features that WordPress provides—which
+are limitless. As you go back and forth between writing, posting, and
+configuring you will eventually end up with a Org2Blog configuration that is
+perfect for you.
+
+From there on in just keep blogging and having fun!
