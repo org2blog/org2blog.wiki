@@ -261,3 +261,15 @@ AsciiMath notation that works in all modern browsers."
 ,#+HTML_HEAD:   src="http://cdn.mathjax.org/mathjax/latest/MathJax.js">
 ,#+HTML_HEAD: </script>
   #+END_EXAMPLE
+
+* Moving Ahead
+
+By now you have a good idea of what you want to accomplish. So take some time
+either to learn a little or a lot with only the goal of having fun and feeling
+satisfied. Just learn enough to be able to login and post to your blog so you
+get warm-fuzzies about it. When you feel settled in, start configuring your
+blog with all of the features that WordPress provides—which are limitless. As
+you go back and forth between writing, posting, and configuring you will
+eventually end up with a Org2Blog configuration that is perfect for you.
+
+From there on in just keep blogging and having fun!
