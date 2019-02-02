@@ -1,0 +1,14 @@
+* Overview
+
+org2blog/wp is a tool to publish directly from Emacs's org-mode to
+WordPress blogs.  org2blog/wp is one of the two packages named
+org2blog.  The other is org2blog/atom by [[http://tehom-blog.blogspot.com/][Tom Breton]].
+
+org2blog/wp should, /ideally/, work with any platform that supports
+xml-rpc but some of WordPress specific features may not work.
+
+org2blog was inspired by and based on a [[http://paste.lisp.org/display/69993][WordPress posting client for
+muse-mode]] written by [[http://www.emacswiki.org/emacs/AshishShukla][Ashish Shukla]].
+
+org2blog is licensed under GPLv3
+
