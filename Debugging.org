@@ -151,3 +151,9 @@ The solution was pretty simple: forbid GnuTLS from using TLSv1.3 like this:
 #+begin_src emacs-lisp
 (setq gnutls-algorithm-priority "NORMAL:-VERS-TLS1.3")
 #+end_src
+
+What caused the problem by who where? I don't know. What I can tell you though
+is that the timing of when issue presented itself was pretty close to when
+TLSv1.3 was nearly standardized and a lot of servers were switching over to
+using it. Maybe the host I was using was slowly cutting sites over to it? I'm
+just happy it works correctly now.
