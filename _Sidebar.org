@@ -1,2 +1,3 @@
 [[Home.org][Home]]
-[[FAQ.org][F.A.Q]]
+
+[[FAQ][F.A.Q]]
