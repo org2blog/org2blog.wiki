@@ -67,5 +67,5 @@ Org mode map.
 
 When you run the Hydra it should look something like this:
 
-[[file:images/org2blog-wp-hydra.png]]
+[[images/org2blog-wp-hydra.png]]
 
