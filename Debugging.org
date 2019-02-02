@@ -1,11 +1,13 @@
 * When Things Go Wrong: How To Debug
 
+** Introduction
+
 When you can't post then you know that things have gone wrong and you need to
 figure out who, what, when, where, why, and how. It is pretty easy though just
 stick with the basics.
 
 Test everything you can do with a web-browser. Is the server up? Can you reach
-it? Can you log in? Can you hit the XML-RPC port? If all of that works then
+it? Can you log in? Can you hit the ~XML-RPC~ port? If all of that works then
 move on looking at your configuration.
 
 Has anything changed? Are your stored credentials still present? Have you
@@ -13,7 +15,7 @@ looked at the ~*Messages*~ buffer? Is your caps-lock key on? If none of these
 resolve it them move on the debugging.
 
 If you have never debugged something before than be at ease because it is
-prety easy. Get started by enabling it by typing ~C-u M-x org2blog/wp-debug~.
+pretty easy. Get started by enabling it by typing ~C-u M-x org2blog/wp-debug~.
 Then read the function documentation for ~org2blog/wp-debug~ by typing ~C-h f
 org2blog/wp-debug~. It is pretty detailed but that is what you need right now.
 
@@ -28,3 +30,124 @@ resolve it.
 Finally when you are finished disable debugging by typing ~M-x
 org2blog/wp-debug~.
 
+** Steps
+
+org2blog/wp operates using the following APIs in the order
+listed below, followed by details about their debug output:
+
+- ~xml-rpc~: Message processing layer
+  - The ~XML~ content to post the request to the server over
+    ~HTTP~. Useful for testing with ~curl~ and comparing the
+    results to ~xml-rpc~.
+    - View call request data in buffer: request-data
+  - The internal data structure used to make the
+    post call. Useful for a quick view of the call details
+    as an Elisp list.
+    - View ~xml-rpc~ method call data in buffer: func-call
+- ~url-util~: Message transfer layer
+  - Debug messages output in buffer: *URL-DEBUG*
+- ~gnutls~: Secure communications layer
+  - Debug messages output in buffer: *Messages*
+
+Investigate by going through layer's messages from top to bottom.
+
+You usually only need to keep track of what is happening between
+two of them because if it is doing what you expect then you
+can move on.
+
+Consider print messages where you need them and also using Edebug.
+With virtually no setup, Edebug lets you walk through a function
+and evaluate local variable to see precisely what is happening.
+
+After studying the request body, messages, and control flow and
+things still don't work then the best thing to do is to test the
+call using another tool. Once you've got a copy of the ~XML~ request
+body you can test it using ~curl~. By this point you'll have a
+better sense of where things are happening, or not, and now
+might be the time to move on to the transfer layer.
+
+If you are investigating at the GnuTLS layer it helps to study
+the debug messages side by side with the output of an analysis
+tool like tcpdump or Wireshark. Viewing them side-by-side helps
+to make better sense of the flow and interactions between what
+you expected, the APIs tried to do, and what really happened
+over the wire. If the time comes to dig deeper into the
+communications layer then start by reading more in the variable
+gnutls-algorithm-priority and it's referenced GnuTLS
+documentation.
+
+This is beyond the domains of Emacs and into GnuTLS. However,
+it will let you do things like selectively enable and disable
+protocols to help narrow down what works and what doesn't, helping
+you further investigate the issue. The contents of the debug
+buffer include things like certificate version and issuer, public
+key algorithm, and protocol. The protocol information is particularly
+important because when clients connect to a server the protocol
+is often negotiated and it might not be what you expect. For
+example this is why your ~XML~ request might work using ~curl~
+but not using gnutls: the negotiated protocol version might not quite work
+right between your client and the server! A solution here then is to
+force a different method by customizing gnutls-algorithm-priority.
+If you get this far, then give yourself a pat on the back for digging
+deeper. It is actually pretty fun to look behind the curtain and what
+is happening on the socket layer. Of course that is only looking
+back at it—at the time it is pretty unpleasant!
+
+Tracking down the unexpected behavior requires no magic–just
+patience and persistence and definitely talking it through
+with others. Before getting overwhelmed, take a break and
+consider reaching out using email or an Issue Request.
+
+Remember: Org2Blog is trying to keep the fun in blogging. So
+enjoy working through your debugging session, it is one step
+closer to doing more blogging!
+
+** References
+
+- [[https://curl.haxx.se/][curl]]
+- [[https://www.gnu.org/software/emacs/manual/html_node/emacs-gnutls/Help-For-Users.html#Help-For-Users][Emacs GnuTLS]]
+- [[https://gnutls.org/manual/html_node/Priority-Strings.html][GnuTLS (Priority Strings)]]
+- [[https://www.tcpdump.org/][TCPDUMP]]
+- [[http://git.savannah.gnu.org/cgit/emacs.git/tree/lisp/url/url-util.el][url-util]]
+- [[https://www.wireshark.org/][WireShark]]
+- [[https://github.com/grettke/xml-rpc-el/blob/master/xml-rpc.el][xml-rpc]]
+
+** Knows Issues And Resolutions
+
+*** Can't Post Unicode
+
+The wiki already [[https://github.com/org2blog/org2blog/wiki/Installation#unicode-character-support][explains]] the resolution for this: the ~xml-rpc~ library had a
+bug created when it started running against a newer version of Emacs. The
+solution, using a branch, is described on the wiki.
+
+*** Inexplicably Can't Login Or Do Anything
+
+For years everything was fine using Org2Blog, it just worked on my box. Then
+once in a while it didn't. And then it only worked one time out of ten. This
+was a major issue.
+
+After testing every combination of every library nothing obvious jumps out.
+Finally I pull out WireShark and curl to see what is happening.
+
+Take a look—
+
+Here is what it looks like when it /doesn't/ work using Org2Blog:
+
+[[images/WireSharpTLSV1Dot2Dump.png]]
+
+Here is what it looks like when it /does/ work using curl:
+
+[[images/WireSharpTLSV1Dot3Dump.png]]
+
+Debugging at the communications layer was an absolute last resort—and it
+payed off. Unbeknownst to me the TLS version used is negotiated between the client
+and the server. For some reason my GnuTLS was negotiating v1.3 with the server
+and puked resulting it sending everything encrypted over HTTP instead of
+encrypted over HTTPS!
+
+The solution was pretty simple: forbid GnuTLS from using TLSv1.3 like this:
+
+#+name: org_gcr_2019-01-31T23-58-28-06-00_cosmicality_B75B85C4-2197-4893-9F13-70D0212F5E8D
+#+begin_src emacs-lisp
+(setq gnutls-algorithm-priority "NORMAL:-VERS-TLS1.3")
+#+end_src
