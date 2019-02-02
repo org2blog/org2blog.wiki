@@ -133,11 +133,11 @@ Take a look—
 
 Here is what it looks like when it /doesn't/ work using Org2Blog:
 
-[[images/WireSharpTLSV1Dot2Dump.png]]
+[[images/WireSharpTLSV1Dot3Dump.png]]
 
 Here is what it looks like when it /does/ work using curl:
 
-[[images/WireSharpTLSV1Dot3Dump.png]]
+[[images/WireSharpTLSV1Dot2Dump.png]]
 
 Debugging at the communications layer was an absolute last resort—and it
 payed off. Unbeknownst to me the TLS version used is negotiated between the client
