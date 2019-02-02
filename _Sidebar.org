@@ -2,6 +2,7 @@
 - [[Overview][Overview]]
 - [[Installation][Installation]]
 - [[Usage][Usage]]
+- [[Debugging][Debugging]]
 - [[Blogs-Using-Org2Blog][Blogs Using Org2Blog]]
 - [[Miscellaneous][Miscellaneous]]
 - [[FAQ][F.A.Q]]
