@@ -1,11 +1,11 @@
-[[Home.org][*Home*]]
+[[Home.org][Home]]
 
-[[Overview][*Overview*]]
+[[Overview][Overview]]
 
-[[Installation][*Installation*]]
+[[Installation][Installation]]
 
-[[Usage][*Usage*]]
+[[Usage][Usage]]
 
-[[Miscellaneous][*Miscellaneous*]]
+[[Miscellaneous][Miscellaneous]]
 
-[[FAQ][*F.A.Q*]]
+[[FAQ][F.A.Q]]
