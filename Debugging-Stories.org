@@ -1,0 +1,45 @@
+* Debugging Stories
+
+** Can't Post Unicode
+
+The wiki already [[https://github.com/org2blog/org2blog/wiki/Installation#unicode-character-support][explains]] the resolution for this: the ~xml-rpc~ library had a
+bug created when it started running against a newer version of Emacs. The
+solution, using a branch, is described on the wiki.
+
+** Inexplicably Can't Login Or Do Anything
+
+For years everything was fine using Org2Blog, it just worked on my box. Then
+once in a while it didn't. And then it only worked one time out of ten. This
+was a major issue.
+
+After testing every combination of every library nothing obvious jumps out.
+Finally I pull out WireShark and curl to see what is happening.
+
+Take a look—
+
+Here is what it looks like when it /doesn't/ work using Org2Blog:
+
+[[images/WireSharpTLSV1Dot3Dump.png]]
+
+Here is what it looks like when it /does/ work using curl:
+
+[[images/WireSharpTLSV1Dot2Dump.png]]
+
+Debugging at the communications layer was an absolute last resort—and it
+payed off. Unbeknownst to me the TLS version used is negotiated between the client
+and the server. For some reason my GnuTLS was negotiating v1.3 with the server
+and puked resulting it sending everything encrypted over HTTP instead of
+encrypted over HTTPS!
+
+The solution was pretty simple: forbid GnuTLS from using TLSv1.3 like this:
+
+#+name: org_gcr_2019-01-31T23-58-28-06-00_cosmicality_B75B85C4-2197-4893-9F13-70D0212F5E8D
+#+begin_src emacs-lisp
+(setq gnutls-algorithm-priority "NORMAL:-VERS-TLS1.3")
+#+end_src
+
+What caused the problem by who where? I don't know. What I can tell you though
+is that the timing of when issue presented itself was pretty close to when
+TLSv1.3 was nearly standardized and a lot of servers were switching over to
+using it. Maybe the host I was using was slowly cutting sites over to it? I'm
+just happy it works correctly now.
