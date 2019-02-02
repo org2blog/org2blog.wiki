@@ -1,0 +1,44 @@
+digraph finite_state_machine {
+  admin [label = "Admin", shape = doublecircle];
+  loggedinp [label = "Already\nlogged in?", shape = diamond];
+  admin -> loggedinp
+  use [label = "Use"];
+  loggedinp -> use [label = "Yes"];
+  loginattempt [label = "Login", shape = diamond];
+  loggedinp -> loginattempt [label = "No"];
+  loginattempt -> use [label = "Success.\nLoads Categories\nAnd Tags"];
+  loginattempt -> admin [label = "Failure"];
+  findfile [label = "Open Entry"];
+  newentry [label = "New Entry"];
+  use -> findfile;
+  use -> newentry;
+  edit [label = "Edit Entry"];
+  findfile -> edit;
+  newentry -> edit;
+  complete [label = "Complete\nTags Or\nCategories"];
+  postit [label = "Post It"];
+  previewit [label = "Preview It"];
+  publishaspost [label="Publish\nIt As\nPost"];
+  publishaspage [label="Publish\nIt As\nPage"];
+  edit -> complete;
+  complete -> edit;
+  edit -> postit;
+  edit -> previewit;
+  edit -> publishaspost;
+  publishaspost -> edit;
+  edit -> publishaspage;
+  goasdraft [label = "Upload Entry To Blog\nAs Draft"]
+  goaspreview [label = "View Draft\nOn Blog\nIn Web Browser"]
+  goaspublishpost [label = "Upload Entry To Blog\nAnd Publish It As Post"]
+  goaspublishpage [label = "Upload Entry To Blog\nAnd Publish It As Page"]
+  postit -> goasdraft;
+  goasdraft -> edit;
+  previewit -> goaspreview;
+  goaspreview -> edit;
+  publishaspost -> goaspublishpost;
+  goaspublishpost -> edit;
+  publishaspage -> goaspublishpage;
+  goaspublishpage -> edit;
+  edit -> use [label = "Close\nBuffer"];
+  use -> admin [label = "Log Out"];
+}

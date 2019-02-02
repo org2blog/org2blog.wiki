@@ -69,3 +69,5 @@ When you run the Hydra it should look something like this:
 
 [[images/org2blog-wp-hydra.png]]
 
+Use this Hydra according to the workflow [[Workflow And Data Consistency][here]]. 
+

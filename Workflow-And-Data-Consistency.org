@@ -1,1 +1,148 @@
-TODO
+* Workflow And Data Consistency
+
+Workflow and data consistency go hand in hand. Org2Blog keeps things pretty
+simple but you need to think through how it works to avoid unexpected blogging
+situations where you lose work or can't even work with categories and tags that
+know exist but Org2Blog can't find them. Having the most fun with Org2Blog
+takes understanding how WordPress works and then moving forward with Org2Blog.
+
+There are a lot of great articles out there about how posting and using
+categories and tags works. Check them out and practice blogging with the
+WordPress editor just to get a sense of how it works. When you are happy with
+that approach you will have a good sense of how to use Org2Blog and move
+forward with the topics below.
+
+** Workflow
+
+[[Workflow.png]]
+
+** Data Consistency
+
+*** Posts
+
+The process of blogging is simple: write your blog, publish it as a draft,
+view it, repeat, and finally publish it. That is when when you write your
+posts directly on WordPress. When you write your posts with Org2Blog and
+post or publish to WordPress the flow is virtually identical but for two little
+differences: the changes made to posts on the server will /never/ be saved, while
+changes made to categories and tags /will/ be synchronized between Org2Blog and
+your blog.
+
+When you write your post you start with an entry either by creating a new one
+or opening and existing one. Your categories and tags are obtained from you
+blog so you can use completion to fill them out. When you are ready you can
+post it to the server, review it, and publish it. When you are reviewing your
+post on the blog and you make some changes or corrections though, the next
+time you post from Org2Blog your changes will disappear. The reason is that
+when you post or publish, Org2Blog uploads your post, replacing whatever was
+out there. This is simple, I know, and it is easy to forget, especially if you
+have been blogging from inside of WordPress for a long time.
+
+Org2Blog will only ever post to the the blog in that one direction. If you
+make changes to the post out on the blog, Org2Blog will not pull them down
+from the server and back into the file storing your entry. Just writing that
+again so you will never be surprised. Categories and tags, too, need your
+attention.
+
+*** Categories and Tags
+
+The following are scenarios that demonstrate how Org2Blog handles a few
+scenarios, revealing what you need to know most
+
+**** Typical Usage
+
+- Login
+  - Categories and tags are obtained from the server and cached
+- Create a new entry
+- Add a Category that already exists, and is therefore in your cache
+- Add new Category, that is not in your cache
+- Add a Tag that already exists, and is therefore in your cache
+- Add new Tag, that is not in your cache
+- Post it
+  - You are prompted: Create 'New category? (y or n), choose yes
+  - That new tag you entered is automatically added to your tag list on your blog
+- Preview
+- Publish it
+- Logout
+  - The local cached of Categories and Tags are obtained from the server are cleared
+  - All other blog information is also cleared
+
+**** Removing Tags And Categories From An Entry
+
+- Login
+  - Categories and tags are obtained from the server and cached
+- Open an existing entry
+- Remove a Category that already exists
+- Remote a Tag that already exists
+- Post it
+- Preview
+- Publish it
+- Logout
+- Open your blog in a web browser. The Category you created still exists. The
+  tag you created still exists. Org2Blog doesn't do anything tricky when you
+  remove Categories or Tags from your post. It always leaves that for you to
+  do manually. This is simpler and the least surprising way of managing that
+  meta data. As I write this it occurs to me that you might not expect any
+  other way of managing metadata here.
+
+**** Newly Added Categories and Tags On Blog Don't Show Up In Emacs
+
+No matter how you approach the solution here, WordPress and Org2Blog will
+always do the /right thing/ when it comes to handling your post metadata. 
+
+***** Handle By Logging In And Logging Out
+
+- Login
+  - Categories and tags are obtained from the server and cached
+- Open your blog in a web browser. The create a new Category and Tag.
+- Open an entry
+- Try to complete Category or Tag but it is not present
+  - It didn't get loaded and cached when you logged in
+- Log out and log back and try again and now it works
+- Post it, Preview, Publish it, Logout
+
+***** When You Ignore The Fact That The Matadata Isn't Loaded
+
+****** And You Don't Create The Category Locally When You Are Asked
+
+- Login
+  - Categories and tags are obtained from the server and cached
+- Open your blog in a web browser. The create a new Category and Tag.
+- Open an entry
+- Try to complete Category or Tag but it is not present
+  - It didn't get loaded and cached when you logged in
+- Ignore it and type the Category and Tag in manually
+- Post it, Org2Blog will ask you if you want to create the Category because it
+  didn't exist in the cache. Say no.
+- On the blog, the Category and Tag you created remain the same.
+- Org2Blog has a those values in the cache so it won't ask you again
+
+****** And You Do Create The Category Locally When You Are Asked
+
+- Login
+  - Categories and tags are obtained from the server and cached
+- Open your blog in a web browser. The create a new Category and Tag.
+- Open an entry
+- Try to complete Category or Tag but it is not present
+  - It didn't get loaded and cached when you logged in
+- Ignore it and type the Category and Tag in manually
+- Post it, Org2Blog will ask you if you want to create the Category because it
+  didn't exist in the cache. Say no.
+- On the blog, the Category and Tag you created remain the same.
+- Org2Blog has a those values in the cache so it won't ask you again
+
+
+
+- Login
+  - Categories and tags are obtained from the server and cached
+- Open your blog in a web browser. The create a new Category and Tag.
+- Open an entry
+- Try to complete Category or Tag but it is not present
+  - It didn't get loaded and cached when you logged in
+- Ignore it and type the Category and Tag in manually
+- Post it, Org2Blog will ask you if you want to create the Category because it
+  didn't exist in the cache. Say yes.
+- Post it
+- When you post it WordPress understand that you are posting with a Category
+  and Tag that already exists. So it posts just fine and you get what you
+  expect.

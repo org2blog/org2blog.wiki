@@ -262,6 +262,16 @@ AsciiMath notation that works in all modern browsers."
 ,#+HTML_HEAD: </script>
   #+END_EXAMPLE
 
+* The Workflow
+
+This packages provides everything you need to blog from Org2Blog to WordPress.
+All of the instructions above lend themselves to a workflow for how you will
+blog and leverage the Hydra. Having read everything here, set up your system,
+and probably already started blogging please read the [[Workflow And Data Consistency][Workflow And Data
+Consistency]] page to view a concise workflow diagram of how you will use the
+package and also learn more about data management. It is worth your time and
+will help you avoid surprised in the future.
+
 * Moving Ahead
 
 By now you have a good idea of what you want to accomplish. So take some time
