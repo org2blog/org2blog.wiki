@@ -261,5 +261,3 @@ AsciiMath notation that works in all modern browsers."
 ,#+HTML_HEAD:   src="http://cdn.mathjax.org/mathjax/latest/MathJax.js">
 ,#+HTML_HEAD: </script>
   #+END_EXAMPLE
-
-[[http://~/tmp/test.org][foo]]
