@@ -1,11 +1,6 @@
-[[Home.org][Home]]
-
-[[Overview][Overview]]
-
-[[Installation][Installation]]
-
-[[Usage][Usage]]
-
-[[Miscellaneous][Miscellaneous]]
-
-[[FAQ][F.A.Q]]
+- [[Home.org][Home]]
+- [[Overview][Overview]]
+- [[Installation][Installation]]
+- [[Usage][Usage]]
+- [[Miscellaneous][Miscellaneous]]
+- [[FAQ][F.A.Q]]
