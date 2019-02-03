@@ -1,6 +1,6 @@
 * Miscellaneous
 
-1. You may want to look at the [[http://orgmode.org/manual/Export-options.html#Export-options][Export options]] and [[http://orgmode.org/manual/HTML-export.html#HTML-export][HTML export]]
+1. You may want to look at the [[http://orgmode.org/manual/HTML-export.html#HTML-export][HTML export]]
    sections of the org-manual.
 
 2. If you wish to post to blogger from org-mode, look at -
