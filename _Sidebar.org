@@ -1,4 +1,4 @@
-- [[Home.org][Home]]
+- [[Home][Home]]
 - [[Overview][Overview]]
 - [[Creating-A-Blog][Creating A Blog]]
 - [[Installation][Installation]]
