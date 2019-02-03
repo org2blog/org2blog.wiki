@@ -46,7 +46,7 @@ listed below, followed by details about their debug output:
     - View ~xml-rpc~ method call data in buffer: func-call
 - ~url-util~: Message transfer layer
   - Debug messages output in buffer: *URL-DEBUG*
-- ~gnutls~: Secure communications layer
+- ~GnuTLS~: Secure communications layer
   - Debug messages output in buffer: *Messages*
 
 Investigate by going through layer's messages from top to bottom.
@@ -85,7 +85,7 @@ key algorithm, and protocol. The protocol information is particularly
 important because when clients connect to a server the protocol
 is often negotiated and it might not be what you expect. For
 example this is why your ~XML~ request might work using ~curl~
-but not using gnutls: the negotiated protocol version might not quite work
+but not using ~GnuTLS~: the negotiated protocol version might not quite work
 right between your client and the server! A solution here then is to
 force a different method by customizing gnutls-algorithm-priority.
 If you get this far, then give yourself a pat on the back for digging
