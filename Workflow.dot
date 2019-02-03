@@ -6,7 +6,7 @@ digraph finite_state_machine {
   loggedinp -> use [label = "Yes"];
   loginattempt [label = "Login", shape = diamond];
   loggedinp -> loginattempt [label = "No"];
-  loginattempt -> use [label = "Success.\nLoads Categories\nAnd Tags"];
+  loginattempt -> use [label = "Success.\nLoad Categoriy\nAnd Tag\nCache"];
   loginattempt -> admin [label = "Failure"];
   findfile [label = "Open Entry"];
   newentry [label = "New Entry"];
