@@ -18,7 +18,9 @@ forward with the topics below.
 
 ** Data Consistency
 
-*** Posts
+*** Posts And Pages
+
+**** Directionality
 
 The process of blogging is simple: write your blog, publish it as a draft,
 view it, repeat, and finally publish it. That is when when you write your
@@ -43,6 +45,14 @@ make changes to the post out on the blog, Org2Blog will not pull them down
 from the server and back into the file storing your entry. Just writing that
 again so you will never be surprised. Categories and tags, too, need your
 attention.
+
+**** Remote Manipulation
+
+WordPress doesn't know anything about your entries and never will. You specify
+the ~POST_ID~ and get to work. You can change your post id to any value you
+which and stomp on that post. Absolutely nothing is stopping you. This aspect
+of directionality is another key point to internalizing how Org2Blog is
+working.
 
 *** Categories and Tags
 
@@ -88,7 +98,7 @@ scenarios, revealing what you need to know most
 **** Newly Added Categories and Tags On Blog Don't Show Up In Emacs
 
 No matter how you approach the solution here, WordPress and Org2Blog will
-always do the /right thing/ when it comes to handling your post metadata. 
+always do the /right thing/ when it comes to handling your post metadata.
 
 ***** Handle By Logging In And Logging Out
 
