@@ -40,5 +40,5 @@ digraph finite_state_machine {
   publishaspage -> goaspublishpage;
   goaspublishpage -> edit;
   edit -> use [label = "Close\nBuffer"];
-  use -> admin [label = "Log Out"];
+  use -> admin [label = "Log Out\nCache of Categories\nand Tags\nis cleared."];
 }
