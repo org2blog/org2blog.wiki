@@ -49,7 +49,7 @@ attention.
 **** Remote Manipulation
 
 WordPress doesn't know anything about your entries and never will. You specify
-the ~POST_ID~ and get to work. You can change your post id to any value you
+the ~POSTID~ and get to work. You can change your post id to any value you
 which and stomp on that post. Absolutely nothing is stopping you. This aspect
 of directionality is another key point to internalizing how Org2Blog is
 working.
