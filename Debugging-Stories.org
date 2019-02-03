@@ -28,7 +28,7 @@ Here is what it looks like when it /does/ work using curl:
 Debugging at the communications layer was an absolute last resort—and it
 payed off. Unbeknownst to me the TLS version used is negotiated between the client
 and the server. For some reason my GnuTLS was negotiating v1.3 with the server
-and puked resulting it sending everything encrypted over HTTP instead of
+and puked resulting it sending everything unencrypted over HTTP instead of
 encrypted over HTTPS!
 
 The solution was pretty simple: forbid GnuTLS from using TLSv1.3 like this:
