@@ -150,7 +150,7 @@ works is now complete.
 
 That is why whether you want to look at an existing post or at a post with
 changes you can always ask for the preview: WordPress always /just works/ and
-that is why you always ask for a preview whethe you are looking at a
+that is why you always ask for a preview whether you are looking at a
 previously published post or at changes you have made to a post and not yet
 published.
 
