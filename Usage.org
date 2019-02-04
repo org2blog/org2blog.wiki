@@ -67,7 +67,7 @@ Then, configure your blog using those credentials, as shown below.
 To browse or customize other variables use the customize group
 function.
 
-~M-x customize-group org2blog/wp RET
+~M-x customize-group org2blog/wp~
 
 ** Logging In
 
