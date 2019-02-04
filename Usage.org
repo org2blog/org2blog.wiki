@@ -89,6 +89,71 @@ Use *M-x org2blog/wp-new-entry*.
 - The parent for a page can be specified using =#+PARENT=.
   ~C-c t~ *C* again provides completion for the page name.
 
+** Previewing Your New Post Or Page
+
+Now you have a Page or Post posted, but not published. The world still hasn't
+been notified about your new content. Before that you probably want to see how
+it actually looks in a web browser.  You can do that either by using
+the Hydra or by typing ~M-x org2blog/wp-preview-buffer-post~ or ~M-x
+org2blog/wp-preview-subtree-post~: your post will show up as a draft.
+
+You will immediately recognize it's /draftiness/ by the =?p1977&preview=true=
+appended to the end of the URL. When you ask WordPress immediately looks up
+your post, finds your newly created post that we can call Verson-1, and show
+you that.
+
+** RE-Viewing Your Existing Post Or Page Before And After Making Changes
+
+Once you've got the hang of posting you will end up with blog on your computer
+that have =POSTIDs= and have been published. Maybe curiosity drives you to open
+up a post and go over it. Without having made any changes you want to open it
+in your web browser. The easiest way to do that is to call
+~org2blog/wp-preview-buffer-post~. But you didn't make changes, so there is
+nothing to preview. Surprised? Don't be. This is exactly how WordPress is
+supposed to work. And before you move on…
+
+If you don't know how WordPress works then /once in a while/ you can get into
+confusing situations by working with Org2Blog. Many times it has to do with
+the difference between working with published post and what happens when you
+want to preview changes to that post. If you aren't that then the rest of this
+section can be skipped. If you are curious about learning more or have
+run into an uncomfortable situation the please read on.
+
+Now that you have gotten the hang of posting using the WordPress editor, this
+process will make sense. The workflow is simple: write a post, make changes,
+review it, post it and you are done. When you published your post it became
+Version-1. When you go back to your post with the =?p1977&preview=true=
+WordPress is smart enough to show you the only version of that page you have
+got, Version-1. Version-1 has already been published so it shows you that
+post. What happens now though after making changes, what does it mean to
+preview?
+
+Now you want to make some changes so you go back to the WordPress editor and
+make them. Before publishing you definitely want to see how it looks so you
+click the button =Preview Changes= button. You obviously want to see the
+changes, but you don't want to actually publish until you are sure it is what
+you want, and WordPress understands that so it saves your modifications as
+Version-2-Changes. At this point WordPress has two versions of your post: Version-1 and
+Version-2-Changes.
+
+Version-1 is what you published a few days ago. Version-2-Changes is what you are
+working on right now. Version-2-Changes is /not/ published, nobody knows about it except
+for you blog and you. So how are you supposed to see it? You see it by
+appending =?p1977&preview=true= just like before.
+
+When WordPress sees this flag, it checks for a post with that ID. It finds two of
+them: one published and one unpublished. WordPress realizes that the only one that
+you /could/ preview is the unpublished Version-2-Changes. That is what it shows
+you. When you are ready to save your changes in Version-2-Changes you will
+publish it and it will replace Version-1 with the content over Version-2. The
+works is now complete.
+
+That is why whether you want to look at an existing post or at a post with
+changes you can always ask for the preview: WordPress always /just works/ and
+that is why you always ask for a preview whethe you are looking at a
+previously published post or at changes you have made to a post and not yet
+published.
+
 ** Using post templates
 
 Custom post templates can be specified by modifying variables
