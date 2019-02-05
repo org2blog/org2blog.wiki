@@ -13,10 +13,13 @@ digraph finite_state_machine {
   newentrybuffer [label = "New Buffer Entry"];
   findfilesubtree [label = "Open Subtree Entry"];
   newentrysubtree [label = "New Subtree Entry"];
+  deletebyid [label = "Delete It\nBy ID"]
   use -> findfilebuffer;
   use -> newentrybuffer;
   use -> findfilesubtree;
   use -> newentrysubtree;
+  use -> deletebyid [label = "Input ID"];
+  deletebyid -> use;
   edit [label = "Edit It"];
   findfilebuffer -> edit;
   newentrybuffer -> edit;
