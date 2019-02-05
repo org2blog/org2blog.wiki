@@ -6,39 +6,37 @@ digraph finite_state_machine {
   loggedinp -> use [label = "Yes"];
   loginattempt [label = "Login", shape = diamond];
   loggedinp -> loginattempt [label = "No"];
-  loginattempt -> use [label = "Success.\nLoad Categoriy\nAnd Tag\nCache"];
+  loginattempt -> use [label = "Success.\nLoad Category\nand Tag\nCache"];
   loginattempt -> admin [label = "Failure"];
-  findfile [label = "Open Entry"];
-  newentry [label = "New Entry"];
-  use -> findfile;
-  use -> newentry;
-  edit [label = "Edit Entry"];
-  findfile -> edit;
-  newentry -> edit;
-  complete [label = "Complete\nTags Or\nCategories"];
-  postit [label = "Post It"];
-  previewit [label = "Preview It"];
-  publishaspost [label="Publish\nIt As\nPost"];
-  publishaspage [label="Publish\nIt As\nPage"];
+  findfilebuffer [label = "Open Buffer Entry"];
+  newentrybuffer [label = "New Buffer Entry"];
+  findfilesubtree [label = "Open Subtree Entry"];
+  newentrysubtree [label = "New Subtree Entry"];
+  use -> findfilebuffer;
+  use -> newentrybuffer;
+  use -> findfilesubtree;
+  use -> newentrysubtree;
+  edit [label = "Edit It"];
+  findfilebuffer -> edit;
+  newentrybuffer -> edit;
+  findfilesubtree -> edit;
+  newentrysubtree -> edit;
+  complete [label = "Complete\nCategory or\nTag"];
+  publishit [label="Publish It"];
+  deleteit [label = "Delete It"];
   edit -> complete;
   complete -> edit;
-  edit -> postit;
-  edit -> previewit;
-  edit -> publishaspost;
-  publishaspost -> edit;
-  edit -> publishaspage;
-  goasdraft [label = "Upload Entry To Blog\nAs Draft"]
-  goaspreview [label = "View Draft\nOn Blog\nIn Web Browser"]
-  goaspublishpost [label = "Upload Entry To Blog\nAnd Publish It As Post"]
-  goaspublishpage [label = "Upload Entry To Blog\nAnd Publish It As Page"]
-  postit -> goasdraft;
-  goasdraft -> edit;
-  previewit -> goaspreview;
-  goaspreview -> edit;
-  publishaspost -> goaspublishpost;
-  goaspublishpost -> edit;
-  publishaspage -> goaspublishpage;
-  goaspublishpage -> edit;
+  edit -> displayit;
+  edit -> publishit;
+  edit -> saveit;
+  edit -> deleteit;
+  saveit [label = "Save It As Draft"]
+  displayit [label = "Display It"]
+  publishit [label = "Publish It"]
+  saveit -> edit;
+  displayit -> edit;
+  publishit -> edit;
+  deleteit -> edit;
   edit -> use [label = "Close\nBuffer"];
-  use -> admin [label = "Log Out\nCache of Categories\nand Tags\nis cleared."];
+  use -> admin [label = "Log Out.\nClear Categories\nand Tags."];
 }
