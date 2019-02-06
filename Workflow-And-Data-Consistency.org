@@ -18,6 +18,10 @@ forward with the topics below.
 
 ** Data Consistency
 
+Implemented as a =push architecture= data only flows in one direction:
+
+- From Org2Blog /to/ WordPress
+
 *** Posts And Pages
 
 **** Directionality
