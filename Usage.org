@@ -251,7 +251,7 @@ To use this [[https://en.support.wordpress.com/code/posting-source-code/][this f
 [[https://wordpress.org/plugins/syntaxhighlighter/][SyntaxHighlighter Evolved]] seems to work well.
 
 To use this, you need to set the variable
-~~org2blog/wp-use-sourcecode-shortcode~ to ~t~. WordPress's sourcecode
+~org2blog/wp-use-sourcecode-shortcode~ to ~t~. WordPress's sourcecode
 shortcode blocks can be given various [[http://en.support.wordpress.com/code/posting-source-code/#configuration-parameters][configuration parameters]]. These can
 be passed to the exported sourcecode shortcode blocks via an =#+ATTR_WP=
 line immediately preceding the =#+BEGIN_SRC= line, e.g.
