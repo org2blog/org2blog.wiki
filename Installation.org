@@ -28,15 +28,10 @@ to your dot emacs.
 
 ** Unicode Character Support
 
-1. As of <2017-06-26 Mon> if you use Unicode characters in your posts or
-   pages then you need to use [[https://github.com/grettke/xml-rpc-el/blob/master/xml-rpc.el][this]] patched version of ~xml-rpc~
-2. Installation steps
-   - Back up your local copy of ~xml-rpc.el~
-   - Copy [[https://raw.githubusercontent.com/grettke/xml-rpc-el/master/xml-rpc.el][this]] patched version of ~xml-rpc.el~ to the =xml-rpc= directory
-   - Delete =xml-rpc.elc=
-   - Restart Emacs
+1.  As of <2019-02-16> ~xml-rpc~ supports Unicode characters. You you no longer
+   need to use the patche branch.
 
-** Auto Loading org2blog Mode
+ Auto Loading org2blog Mode
 
 - Add ~org2blog/wp-org-mode-hook-fn~ to ~org-mode-hook~
 - So that ~org2blog/wp-mode~ is automatically enabled when ~#+ORG2BLOG:~ is
@@ -69,5 +64,5 @@ When you run the Hydra it should look something like this:
 
 [[images/org2blog-wp-hydra.png]]
 
-Use this Hydra according to the workflow [[Workflow And Data Consistency][here]]. 
+Use this Hydra according to the workflow [[Workflow And Data Consistency][here]].
 
