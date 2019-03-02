@@ -146,3 +146,12 @@ These are commands that insert markup into your post.
 - [ ] Download source and use that
 - [ ] Create a package and install it
 - [ ] Install from MELPA
+
+* README
+
+- [ ] Badges
+  - [ ] Verions
+  - [ ] Links
+- [ ] Body
+  - [ ] Spell check
+  - [ ] Link check    
