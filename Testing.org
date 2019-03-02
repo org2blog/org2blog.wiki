@@ -147,11 +147,21 @@ These are commands that insert markup into your post.
 - [ ] Create a package and install it
 - [ ] Install from MELPA
 
-* README
+* Documents
 
+- [ ] Spell check
+- [ ] Link check
+
+** README
+
+- [ ] Standard
 - [ ] Badges
   - [ ] Verions
   - [ ] Links
-- [ ] Body
-  - [ ] Spell check
-  - [ ] Link check    
+
+** Other
+
+- [ ] Contributing
+  - [ ] Standard
+- [ ] ISSUE_TEMPLATE
+  - [ ] Standard
