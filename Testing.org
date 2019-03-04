@@ -24,8 +24,9 @@ These are user facing system information commands.
 
 - [ ] Commands
   - [ ] ~owp-user-interface~
-    - [ ] Main UI
-    - [ ] Insert UI
+    - [ ] Main Menu
+    - [ ] Insert Menu
+    - [ ] Variables Menu
   - [ ] ~owp-readme~
     - All URLs open to live links
   - [ ] ~owp-version-info~
