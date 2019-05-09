@@ -16,6 +16,7 @@ Please let us know about more blogs to add to the list!
 - [[http://irreal.org/blog/][Irreal]]
 - [[http://www.mikeyboldt.com/][Mikey Boldt]]
 - [[http://mrblog.nl/][MrBlog]]
+- [[https://nickhigham.wordpress.com/][Nick Higham]]
 - [[http://blog.pengworld.com/][Pengworld blog]]
 - [[http://www.sccg.sk/~chalmo/][Pri krbe]]
 - [[http://rvfblog.wordpress.com/][Rafael's Blog]]
