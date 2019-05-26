@@ -82,14 +82,16 @@ log you out of the active blog.
 Use *M-x org2blog/wp-new-entry*.
 
 - Tags and Categories are comma or space separated values.
-  Completion (for both) is triggered using *C-c t*.  If a new
+  Completion (for both) is triggered using *C-c M-p t*.  If a new
   category is used you will be prompted before adding it.
 - The excerpt for a post can be written as =#+DESCRIPTION=.
 - The Permalink of a post can be set using =#+PERMALINK=.
 - The parent for a page can be specified using =#+PARENT=.
-  ~C-c t~ *C* again provides completion for the page name.
+  ~C-c M-p t~ *C* again provides completion for the page name.
 
 ** Previewing Your New Post Or Page
+
+Use *M-x org2blog/wp-post-buffer* (~C-c M-p d~)
 
 Now you have a Page or Post posted, but not published. The world still hasn't
 been notified about your new content. Before that you probably want to see how
@@ -101,6 +103,8 @@ You will immediately recognize it's /draftiness/ by the =?p1977&preview=true=
 appended to the end of the URL. When you ask WordPress immediately looks up
 your post, finds your newly created post that we can call Verson-1, and show
 you that.
+
+*Remember* _You must be logged in on your browser to see preview posts_  Otherwise you'll see 404.
 
 ** RE-Viewing Your Existing Post Or Page Before And After Making Changes
 
