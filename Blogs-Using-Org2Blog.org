@@ -3,6 +3,7 @@ Here are some blogs using Org2Blog.
 Please let us know about more blogs to add to the list!
 
 - [[http://alea.fr.eu.org/][Alea]]
+- [[https://arenzana.org/][Arenzana]]
 - [[http://ringloo.wordpress.com/][Blog]]
 - [[http://blog.binchen.org/][Chen Bin's Blog]]
 - [[http://langec.wordpress.com][Christoph Lange Weblog]] (featuring [[http://langec.wordpress.com/2012/01/20/blogging-from-emacs/][a post about org2blog]])
